@@ -1,0 +1,26 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjE5NjI1MCwidHlwZSI6ImN1c3RvZHkiLCJrZXkiOiIweDJjZDQ2RWE4MDlhN0U1NTBBODQ2OTA5MUNBMDI2ZWE3RjYyQzk2MDcifQ",
+    "payload": "eyJkb21haW4iOiJxdWl6ei1kZWx0YS10ZW4udmVyY2VsLmFwcCJ9",
+    "signature": "qJya8TYptWVc8cPsW99+k8LesPwPvq7tNOhAe+GiDmwKuU9IDoDzAH4F1DZQNnWf40MfLnGznGKZQP/+LGt2UBw="
+  },
+  "frame": {
+    "version": "1",
+    "name": "Crypto Quiz Challenge",
+    "iconUrl": "https://quizz-delta-ten.vercel.app/sphere.svg",
+    "homeUrl": "https://quizz-delta-ten.vercel.app",
+    "imageUrl": "https://quizz-delta-ten.vercel.app/sphere.svg",
+    "buttonTitle": "Start Quiz",
+    "splashImageUrl": "https://quizz-delta-ten.vercel.app/sphere.svg",
+    "splashBackgroundColor": "#667eea",
+    "webhookUrl": "https://quizz-delta-ten.vercel.app/api/frame",
+    "subtitle": "Test Your Crypto Knowledge",
+    "description": "Challenge yourself with questions about Bitcoin, Ethereum, DeFi, NFTs, and blockchain technology. Get instant feedback and explanations for each answer!",
+    "primaryCategory": "education",
+    "tags": ["crypto", "quiz", "education", "blockchain", "defi"],
+    "tagline": "Test your crypto knowledge!",
+    "ogTitle": "Crypto Quiz Challenge",
+    "ogDescription": "Test your knowledge of cryptocurrency, blockchain technology, and DeFi with our interactive quiz!",
+    "ogImageUrl": "https://quizz-delta-ten.vercel.app/sphere.svg"
+  }
+}
